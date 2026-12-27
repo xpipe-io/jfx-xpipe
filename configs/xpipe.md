@@ -21,6 +21,9 @@ https://github.com/openjdk/jfx/pull/2284
 https://github.com/crschnick/jfx/tree/css-reuse-optin
 https://github.com/openjdk/jfx/pull/2372
 https://github.com/crschnick/jfx/tree/focus-ineligible-scroll
+https://github.com/crschnick/jfx/tree/pulse-logger-resize
+https://github.com/crschnick/jfx/tree/ng-overlap
+https://github.com/crschnick/jfx/tree/ng-nonuniform-radii
 <!-- MERGE-LIST-END -->
 
 The artifacts are built with the following additional properties:
