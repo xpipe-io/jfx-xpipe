@@ -25,6 +25,7 @@ https://github.com/crschnick/jfx/tree/pulse-logger-resize
 https://github.com/crschnick/jfx/tree/ng-overlap
 https://github.com/crschnick/jfx/tree/ng-nonuniform-radii
 https://github.com/crschnick/jfx/tree/descendant-selector
+https://github.com/crschnick/jfx/tree/scroll-cache
 <!-- MERGE-LIST-END -->
 
 The artifacts are built with the following additional properties:
