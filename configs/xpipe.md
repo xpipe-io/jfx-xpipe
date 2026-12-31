@@ -26,6 +26,8 @@ https://github.com/crschnick/jfx/tree/ng-overlap
 https://github.com/crschnick/jfx/tree/ng-nonuniform-radii
 https://github.com/crschnick/jfx/tree/descendant-selector
 https://github.com/crschnick/jfx/tree/scroll-cache
+https://github.com/crschnick/jfx/tree/webpage-url
+https://github.com/crschnick/jfx/tree/slider-npe
 <!-- MERGE-LIST-END -->
 
 The artifacts are built with the following additional properties:
